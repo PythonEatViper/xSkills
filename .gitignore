@@ -1,6 +1,14 @@
-memory/*
+.openclaw/
+memory/
 *.pyc
 __pycache__/
-node_modules/
 .env
-.openclaw/
+.venv/
+.*.swp
+*test_*.py
+*debug_*.py
+temp/
+*.png
+*.svg
+*.jpg
+feishu_doc.md

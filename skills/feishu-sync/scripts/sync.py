@@ -85,7 +85,32 @@ def push():
     gitignore = os.path.join(ws, ".gitignore")
     if not os.path.exists(gitignore):
         with open(gitignore, "w") as f:
-            f.write("memory/*\n*.pyc\n__pycache__/\nnode_modules/\n.env\n")
+            f.write("""# 工作区状态
+.openclaw/
+
+# 日常记录
+memory/
+
+# Python
+*.pyc
+__pycache__/
+
+# 环境配置
+.env
+.venv/
+.*.swp
+
+# 临时测试文件
+*test_*.py
+*debug_*.py
+temp/
+
+# 生成的文件
+*.png
+*.svg
+*.jpg
+feishu_doc.md
+""")
         print(".gitignore 已创建")
     
     # Stage and commit
